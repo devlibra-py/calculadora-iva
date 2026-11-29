@@ -1,6 +1,6 @@
 'use strict';
 
-const TIPOS_IVA = { general: 21, reducido: 10, superreducido: 4, exento: 0 };
+const TIPOS_IVA = Object.freeze({ general: 21, reducido: 10, superreducido: 4, exento: 0 });
 
 function redondear(valor) {
   return Math.round(valor * 100) / 100;
