@@ -19,3 +19,9 @@ test('precioFinal usa el tipo general por defecto', () => {
   assert.equal(precioFinal(100), 121);
   assert.equal(precioFinal(19.99, 'reducido'), 21.99);
 });
+
+test('rechaza tipos desconocidos y bases no válidas', () => {
+  assert.throws(() => calcularIva(100, 'genral'), /Tipo de IVA desconocido/);
+  assert.throws(() => calcularIva(-5, 'general'), RangeError);
+  assert.throws(() => calcularIva('100', 'general'), RangeError);
+});

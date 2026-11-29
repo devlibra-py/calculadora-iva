@@ -7,6 +7,12 @@ function redondear(valor) {
 }
 
 function calcularIva(base, tipo) {
+  if (typeof base !== 'number' || Number.isNaN(base) || base < 0) {
+    throw new RangeError('La base debe ser un número mayor o igual que 0');
+  }
+  if (!(tipo in TIPOS_IVA)) {
+    throw new Error(`Tipo de IVA desconocido: ${tipo}`);
+  }
   const porcentaje = TIPOS_IVA[tipo];
   return redondear(base * porcentaje / 100);
 }
