@@ -4,7 +4,8 @@
   "description": "Calculadora de precios con IVA para la práctica 2 de MP0614",
   "main": "src/precios.js",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "docs": "jsdoc src -d docs/api -R README.md"
   },
   "keywords": [],
   "author": "Italo Silva",
@@ -12,5 +13,8 @@
   "type": "commonjs",
   "engines": {
     "node": ">=20"
+  },
+  "devDependencies": {
+    "jsdoc": "^4.0.5"
   }
 }
