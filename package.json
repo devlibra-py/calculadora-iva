@@ -1,0 +1,16 @@
+{
+  "name": "calculadora-iva",
+  "version": "0.1.0",
+  "description": "Calculadora de precios con IVA para la práctica 2 de MP0614",
+  "main": "src/precios.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "Italo Silva",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  }
+}

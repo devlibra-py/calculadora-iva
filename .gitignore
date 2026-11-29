@@ -1,0 +1,19 @@
+# Dependencias (se reinstalan con npm ci)
+node_modules/
+
+# Variables de entorno y claves
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+*.log
+
+# Sistema y editores
+.DS_Store
+.vscode/
+.idea/
+
+# Cobertura de pruebas
+coverage/
