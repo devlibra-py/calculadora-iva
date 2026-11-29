@@ -11,4 +11,8 @@ function calcularIva(base, tipo) {
   return redondear(base * porcentaje / 100);
 }
 
-module.exports = { TIPOS_IVA, redondear, calcularIva };
+function precioFinal(base, tipo = 'general') {
+  return redondear(base + calcularIva(base, tipo));
+}
+
+module.exports = { TIPOS_IVA, redondear, calcularIva, precioFinal };
