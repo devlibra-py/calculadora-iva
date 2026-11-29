@@ -25,3 +25,7 @@ test('rechaza tipos desconocidos y bases no válidas', () => {
   assert.throws(() => calcularIva(-5, 'general'), RangeError);
   assert.throws(() => calcularIva('100', 'general'), RangeError);
 });
+
+test('el tipo exento no suma IVA', () => {
+  assert.equal(precioFinal(50, 'exento'), 50);
+});
